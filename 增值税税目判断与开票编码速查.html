@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>增值税税目判断与开票编码速查（2026 新法版）</title>
+<style>
+:root{--bg:#f6f7f9;--card:#ffffff;--ink:#1a2230;--sub:#5b6676;--line:#e2e6ed;--accent:#1d5fbf;--warn:#b3401f;--warnbg:#fff3ee;--ok:#1d6b4f;--okbg:#eef7f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.7 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 22px 70px}
+header{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+h1{margin:0 0 8px;font-size:24px;font-weight:600;letter-spacing:.3px}
+.meta{color:var(--sub);font-size:13px}
+.notice{margin-top:18px;background:var(--warnbg);border-left:4px solid var(--warn);padding:12px 16px;border-radius:6px;color:#7d3018;font-size:13px}
+.notice b{color:var(--warn)}
+nav{position:sticky;top:0;z-index:9;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:16px 0;padding:10px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px}
+nav a{color:var(--accent);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.toolbar{display:flex;align-items:center;gap:10px;margin:0 0 16px;flex-wrap:wrap}
+input[type=search]{flex:1;min-width:260px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-size:14px;background:var(--card);color:var(--ink)}
+button{padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer;font-size:13px}
+button:hover{border-color:var(--accent);color:var(--accent)}
+#cnt{color:var(--sub);font-size:13px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin:0 0 18px}
+h2{margin:0 0 6px;font-size:19px;font-weight:600;border-left:4px solid var(--accent);padding-left:10px}
+h3{margin:22px 0 8px;font-size:15px;font-weight:600}
+.lead{color:var(--sub);font-size:13px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:12px}
+.step{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fbfcfe}
+.step .no{display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;background:var(--accent);color:#fff;border-radius:6px;font-size:12px;margin-right:8px}
+.step b{font-size:14px}
+.step p{margin:8px 0 0;color:var(--sub);font-size:13px}
+.tag{display:inline-block;padding:1px 7px;border-radius:5px;font-size:12px;background:#eef3fb;color:var(--accent);margin-right:4px}
+.tag.r{background:#fdeeea;color:var(--warn)}
+.tag.g{background:var(--okbg);color:var(--ok)}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#f0f3f8;font-weight:600;white-space:nowrap}
+tbody tr:nth-child(even){background:#fafbfd}
+td.rate{white-space:nowrap;font-weight:600}
+td.cat{white-space:nowrap;color:var(--accent);font-weight:600}
+.small{font-size:12px;color:var(--sub)}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin:4px 0}
+.box{background:#fbfcfe;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:12px}
+.box.ok{background:var(--okbg);border-color:#c9e6d7}
+code{background:#f0f3f8;padding:1px 5px;border-radius:4px;font-size:12px}
+a{color:var(--accent)}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:10px}
+@media print{nav,.toolbar{display:none}section{break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>增值税税目判断与开票编码速查</h1>
+  <div class="meta">2026 年新法版 · 依据《中华人民共和国增值税法》及其实施条例、财政部 税务总局公告 2026 年第 9 号 · 整理日期：2026-12-09</div>
+  <div class="notice"><b>先看这条：</b>2026 年 1 月 1 日起税目结构已变，5 大类应税交易精简为 4 大类，销售服务由 7 大类变 6 大类；原「现代服务」「生活服务」合并为「生产生活服务」（下设 15 个小类），原「加工修理修配劳务」更名为「加工修理修配服务」并入销售服务但仍适用 13%。2026 年 5 月底开票系统完成编码库升级，旧编码、旧简称（现代服务／生活服务）已失效，继续沿用会提示「商品简称不合法」。税率 13%／9%／6%／0% 三档加零税率保持不变。</div>
+</header>
+
+<nav>
+  <a href="#s1">① 六步判断法</a>
+  <a href="#s2">② 业务实质四个维度</a>
+  <a href="#s3">③ 新旧税目对照</a>
+  <a href="#s4">④ 最新税目明细总表</a>
+  <a href="#s5">⑤ 常见易错对照</a>
+  <a href="#s6">⑥ 开票实操与报错</a>
+  <a href="#s7">⑦ 政策依据</a>
+</nav>
+
+<div class="toolbar">
+  <input type="search" id="q" placeholder="搜业务/税目/税率，例如：园林绿化、货运代理、光租、9%、30901…">
+  <button id="reset">重置</button>
+  <span id="cnt"></span>
+</div>
+
+<section id="s1">
+  <h2>① 按业务实质定税目的六步判断法</h2>
+  <p class="lead">核心原则：看合同约定的<b>交易标的与双方权利义务</b>，不看企业名称、行业、会计科目，也不看发票品名的字面叫法。先定大类，再落明细，最后校验编码、税率、票面简称三者自洽。</p>
+  <div class="grid">
+    <div class="step"><span class="no">1</span><b>先判「是不是应税交易」</b><p>需同时满足：在境内发生 + 有偿 + 不属于不征税情形。排除增值税法第六条：员工为受雇单位提供取得工资薪金的服务、行政事业性收费和政府性基金、依法被征收征用取得的补偿、存款利息。另注意第五条视同应税交易（自产／委托加工货物用于集体福利或个人消费、无偿转让货物、无偿转让无形资产／不动产／金融商品）。</p></div>
+    <div class="step"><span class="no">2</span><b>判「交易标的的形态」，四选一</b><p>货物＝有形动产、电力、热力、气体等；服务＝提供活动／成果；无形资产＝不具实物形态但能带来经济利益的资产（所有权或使用权）；不动产＝不能移动或移动后引起性质、形状改变的资产。这一步决定一级大类。</p></div>
+    <div class="step"><span class="no">3</span><b>判「转让所有权，还是让渡使用权／提供劳务」</b><p>转移货物、不动产、无形资产所有权 → 销售货物／不动产／无形资产；只让渡一段时间的使用权 → 租赁服务；受托加工、修复货物 → 加工修理修配服务；对建筑物构筑物施工 → 建筑服务。服务再按功能归入 6 大类：位移（交通运输）、邮政、通信、营造（建筑）、资金（金融）、其余技术性与生活性服务（生产生活服务）。</p></div>
+    <div class="step"><span class="no">4</span><b>拆「一项交易还是两项以上交易」</b><p>两项以上应税交易且税率不同（增值税法第十二条）＝兼营：分别核算、分别选编码、分行开票；未分别核算从高适用税率。一项交易涉及两个以上税率（第十三条）＝按<b>主要业务</b>适用税率，整单跟主业走；实施条例第十条要求业务间有明显主附关系——主要业务体现交易实质和目的，附属业务是主要业务的必要补充并以其发生为前提。2026 年第 13 号公告给出四类范例：软件＋安装维护培训按软件、自产货物＋安装按货物、充换电＋服务费按电力、交通工具租赁＋信息技术服务费按租赁。新规则不再按「企业主业」判断，也不再限于货物＋服务的组合。</p></div>
+    <div class="step"><span class="no">5</span><b>落「明细子目」</b><p>对照 2026 年第 9 号公告附件 2《销售服务、无形资产、不动产注释》逐层匹配；货物对照附件 1《适用 9% 增值税税率货物范围注释》判断 13% 还是 9%。找不到精确项时用「其他生产生活服务」等兜底子目，不要随意挂到相近但实质不同的大类。货物编码可借助《统计用产品分类目录》按物理／化学／生产经营／材质／工艺技术／用途／服务属性七类特征做同质性归类。</p></div>
+    <div class="step"><span class="no">6</span><b>校验「编码—税率—票面简称」</b><p>选定编码后核对系统带出的税率与商品简称：服务类现统一显示「生产生活服务」，加工修理修配服务单独显示其简称，货物／建筑／运输等显示各自类名；再用「反查法」验证：若税率与所选大类不匹配（如建筑业务带出 6%），说明大类选错。最后在【项目信息维护】保存常用项目，避免逐单出错。</p></div>
+  </div>
+  <div class="box"><b>一句话方法：</b>合同标的定形态 → 权利义务定所有权还是服务 → 服务按功能定 6 大类 → 一项／多项定兼营还是主附 → 注释条文定明细 → 编码税率简称三者互证。</div>
+</section>
+
+<section id="s2">
+  <h2>② 判断「业务实质」的四个维度</h2>
+  <table>
+    <thead><tr><th style="width:15%">维度</th><th style="width:42%">要问自己的问题</th><th>结论指向</th></tr></thead>
+    <tbody>
+      <tr><td class="cat">合同标的与权利义务</td><td>合同到底约定交付什么？验收标准是什么？谁承担成果责任？价款是按件、按工时、按里程还是按效果？</td><td>这是最权威的依据。12366 明确：销售应税服务应<b>依合同协议约定的双方权利义务等具体条款</b>判断实质，进而界定适用政策。合同拆得开、分别计价分别核算 → 兼营；一个标的、一个总价、从属不可分 → 一项交易按主业。</td></tr>
+      <tr><td class="cat">标的物形态与所有权</td><td>是否有实物形态？是否可移动？转移的是所有权还是使用权？是否交付载体？</td><td>有形动产→货物；不可移动→不动产；无实物形态的权利→无形资产；只让渡使用期→租赁服务；受托加工／修货→加工修理修配服务。</td></tr>
+      <tr><td class="cat">服务的成果／功能</td><td>客户买到的是「位移」「通信」「建筑物」「资金融通」「技术知识成果」还是「日常生活消费」？</td><td>交通运输／电信／建筑／金融／生产生活服务。例如同为「船」，配操作人员完成航次是运输 9%，不配人只收固定租金是租赁 13%。</td></tr>
+      <tr><td class="cat">客户核心需求与主附关系</td><td>没有附属业务，主业务还能独立成立吗？附属业务是否以主业务发生为前提？</td><td>是 → 一项交易按主要业务税率与编码（法第十三条、条例第十条）；否 → 兼营，分别核算（法第十二条）。「打包开票」不能当然按低税率处理。</td></tr>
+      <tr><td class="cat">反向排除（常见误区）</td><td>是否只按行业、发票品名、会计科目、客户要求或对方科目去选？</td><td>这些都<b>不是</b>判定依据。例如「服务费」「管理费」「工程款」只是叫法：物业管理属商务辅助 6%，建筑劳务属建筑服务 9%，设备维修属加工修理修配服务 13%。</td></tr>
+    </tbody>
+  </table>
+  <div class="box ok"><b>编码检索技巧（12366 建议）：</b>① 优先直接输入业务关键词（如「餐饮」「香蕉」）让系统匹配；② 名称过长时缩短并换切入点，例如「医用植入钢钉」应搜「植入」而非「钢钉」，否则会落到建筑材料；③ 同一类内按产品同质性原则选择；④ 服务类按合同权利义务判断，混合销售统一按应税服务选编码。</div>
+</section>
+
+<section id="s3">
+  <h2>③ 2026 年新旧税目口径对照</h2>
+  <table>
+    <thead><tr><th style="width:22%">项目</th><th style="width:39%">2026 年 1 月 1 日前</th><th>2026 年 1 月 1 日起（现行）</th></tr></thead>
+    <tbody>
+      <tr><td class="cat">应税交易大类</td><td>5 类：销售货物、加工修理修配劳务、销售服务、销售无形资产、销售不动产</td><td><b>4 类</b>：销售货物、销售服务、销售无形资产、销售不动产；统一称「应税交易」</td></tr>
+      <tr><td class="cat">销售服务大类</td><td>7 类：交通运输、邮政、电信、建筑、金融、现代服务、生活服务</td><td><b>6 类</b>：交通运输、邮政、电信、建筑、金融、<b>生产生活服务</b>（原现代＋生活合并，下设 15 小类）</td></tr>
+      <tr><td class="cat">加工修理修配</td><td>独立税目「劳务」，13%</td><td>更名为「<b>加工修理修配服务</b>」，归入生产生活服务，<b>税率仍 13%</b>，票面简称单独显示</td></tr>
+      <tr><td class="cat">电信服务</td><td>手机流量、短信彩信、宽带接入按增值电信 6%</td><td>划入<b>基础电信服务 9%</b>；其余数据传输应用、卫星电视落地转接等仍为增值电信 6%</td></tr>
+      <tr><td class="cat">混合销售规则</td><td>限「一项销售行为既涉服务又涉货物」，按<b>企业主业</b>（货物生产批发零售或其他）定税</td><td>不再限组合类型，改为「一项应税交易涉及两个以上税率」时按<b>交易的主要业务</b>（主附关系）适用税率；兼营仍要求分别核算、未分别核算从高</td></tr>
+      <tr><td class="cat">开票编码与简称</td><td>现代服务 304 开头、生活服务 307 开头、劳务独立编码；票面显示「现代服务」「生活服务」</td><td>2026 年 5 月底系统升级后旧编码／旧简称失效；服务类票面统一显示「<b>生产生活服务</b>」，加工修理修配服务单独显示；<b>税率不变</b></td></tr>
+      <tr><td class="cat">税率结构</td><td>13%、9%、6%、0%</td><td>保持不变；法定征收率规范为 3%，5% 等特殊情形由国务院另行规定</td></tr>
+      <tr><td class="cat">9% 货物范围</td><td>按原有注释</td><td>公告附件 1 细化；豆制品、燕窝、干鱼翅、动物排泄物等明确不属于初级农产品，不适用 9%</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s4">
+  <h2>④ 最新增值税税目明细总表（2026 年第 9 号公告口径）</h2>
+  <p class="lead">下表为开票时实际要落的「大类 → 明细」清单。编码前缀一列仅列有官方资料佐证的条目，其余请以电子税务局【项目信息维护】实时编码库为准；票面简称由系统按编码自动带出。可用顶部搜索框按业务或税率筛选。</p>
+  <table>
+    <thead><tr><th style="width:11%">一级</th><th style="width:15%">二级大类</th><th style="width:34%">明细子目（最新）</th><th style="width:9%">税率</th><th style="width:12%">编码／简称参考</th><th>判定要点与典型业务</th></tr></thead>
+    <tbody>
+      <tr><td class="cat">销售货物</td><td>一般货物</td><td>有形动产、电力、热力、气体等；未列入 9% 注释的其他货物</td><td class="rate">13%</td><td>1xx · 按货物简称</td><td>核心是转让货物所有权；先看附件 1 是否属于低税率列举</td></tr>
+      <tr><td class="cat">销售货物</td><td>9% 列举货物（一）</td><td>农产品（农业、林业、畜牧业、渔业的初级产品：粮食、蔬菜、烟叶、茶叶、园艺植物、药用植物、油料植物、纤维植物、糖料植物、林业产品等）、食用植物油、食用盐</td><td class="rate">9%</td><td>1xx</td><td>以「初级产品」为界；速冻食品、方便面、熟食品、精制茶、水果罐头、炒制坚果、中成药、锯材、竹笋罐头等不属于 9% 范围</td></tr>
+      <tr><td class="cat">销售货物</td><td>9% 列举货物（二）</td><td>自来水、暖气、冷气、热水、煤气、石油液化气、天然气、二甲醚、沼气、居民用煤炭制品</td><td class="rate">9%</td><td>1xx</td><td>按附件 1 逐项名称判定</td></tr>
+      <tr><td class="cat">销售货物</td><td>9% 列举货物（三）</td><td>图书、报纸、杂志、音像制品、电子出版物</td><td class="rate">9%</td><td>1xx</td><td>须符合出版／刊号等条件；自印资料不当然适用</td></tr>
+      <tr><td class="cat">销售货物</td><td>9% 列举货物（四）</td><td>饲料、化肥、农药、农机、农膜</td><td class="rate">9%</td><td>1xx</td><td>农机零部件、农用汽车、机动渔船、森林砍伐机械不属于农机；硝酸铵不属于化肥</td></tr>
+      <tr><td class="cat">进口货物</td><td>—</td><td>进口货物</td><td class="rate">13%／9%</td><td>—</td><td>与销售货物同一税目口径</td></tr>
+
+      <tr><td class="cat">销售服务</td><td>交通运输服务</td><td>陆路运输（铁路运输、其他陆路：公路、缆车、索道、地铁、城市轻轨）；水路运输（含程租、期租）；航空运输（含湿租、航天运输）；管道运输；无运输工具承运业务；已售票逾期未消费的运输逾期票证收入</td><td class="rate">9%</td><td>3xx · 交通运输服务</td><td>本质是「利用运输工具使空间位置转移」并以承运人身份承担责任；出租车公司向自有出租车司机收取的管理费按陆路运输</td></tr>
+      <tr><td class="cat">销售服务</td><td>邮政服务</td><td>邮政普遍服务、邮政特殊服务、其他邮政服务</td><td class="rate">9%</td><td>3xx · 邮政服务</td><td>限中国邮政集团及其所属邮政企业提供的邮件寄递、汇兑、机要通信等基本服务；快递企业不适用本类</td></tr>
+      <tr><td class="cat">销售服务</td><td>电信服务 · 基础</td><td>语音通话、手机流量、短信和彩信、互联网宽带接入，以及出租或出售带宽、波长等网络元素</td><td class="rate">9%</td><td>3xx · 电信服务</td><td><b>2026 新变化</b>：流量、短信彩信、宽带接入由 6% 调整至 9%</td></tr>
+      <tr><td class="cat">销售服务</td><td>电信服务 · 增值</td><td>电子数据和信息的传输及应用服务（不含手机流量）、互联网接入服务（不含宽带接入）、卫星电视信号落地转接等</td><td class="rate">6%</td><td>3xx · 电信服务</td><td>与基础电信按业务类型区分，不看运营商</td></tr>
+      <tr><td class="cat">销售服务</td><td>建筑服务</td><td>工程服务、安装服务、修缮服务、装饰服务、其他建筑服务（钻井打井、拆除建筑物构筑物、平整土地、园林绿化、疏浚不含航道疏浚、建筑物平移、搭脚手架、爆破、矿山穿孔、表面附着物剥离和清理等）</td><td class="rate">9%</td><td>3xx · 建筑服务</td><td>标的为建筑物、构筑物及其附属设施；水电燃气宽带等经营者收取的安装费、初装费、开户费、扩容费按安装服务；<b>建筑劳务切勿误选生产生活服务</b></td></tr>
+      <tr><td class="cat">销售服务</td><td>金融服务</td><td>贷款服务、直接收费金融服务、保险服务（人身保险、财产保险）、金融商品转让</td><td class="rate">6%</td><td>3xx · 金融服务</td><td>保本收益、固定利润／保底利润按贷款服务；非保本投资收益不属于应税交易；融资性售后回租按贷款服务，不按租赁</td></tr>
+
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>1 研发和技术服务</td><td>研发服务、合同能源管理服务、工程勘察勘探服务、专业技术服务（气象、地震、海洋、测绘、城市规划、环境与生态监测等）</td><td class="rate">6%</td><td>30401</td><td>技术性、知识性服务；与技术转让／技术开发相关且价款开在同一张发票的咨询、技术服务可享免税</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>2 信息技术服务</td><td>软件服务、电路设计及测试服务、信息系统服务、业务流程管理服务、信息系统增值服务</td><td class="rate">6%</td><td>30402</td><td>提供开发／维护／测试／系统运营等服务；若交付的是软件产品载体所有权，按货物；转让软件著作权按无形资产</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>3 文化创意服务</td><td>设计服务、知识产权服务、广告服务、会议展览服务</td><td class="rate">6%</td><td>30403</td><td>宾馆等提供会议场地及配套服务按会议展览服务；广告代理、发布、播映、宣传、展示属广告服务</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>4 物流辅助服务</td><td>航空服务（航空地面、通用航空）、港口码头服务、货运客运场站服务、打捞救助服务、装卸搬运服务、仓储服务、收派服务</td><td class="rate">6%</td><td>30404</td><td>快递企业提供快递服务收入按<b>收派服务</b>；快递企业仅提供运输服务的按交通运输服务 9%</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>5 租赁服务</td><td>融资租赁服务（有形动产／不动产）、经营租赁服务（有形动产／不动产）</td><td class="rate">有形动产 13%<br>不动产 9%</td><td>30405</td><td>关键看<b>是否配备操作人员</b>、标的是动产还是不动产；广告位出租、车辆停放服务、道路通行费（过路／过桥／过闸）按不动产经营租赁；光租、干租属经营租赁</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>6 鉴证咨询服务</td><td>认证服务、鉴证服务、咨询服务</td><td class="rate">6%</td><td>30406</td><td>翻译服务、市场调查服务按咨询服务；机动车检测按认证服务，检测中更换零配件、调试等随主业走</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>7 广播影视服务</td><td>广播影视节目（作品）的制作服务、发行服务、播映（含放映）服务</td><td class="rate">6%</td><td>30407</td><td>含转让体育赛事等活动的报道及播映权（发行服务）</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>8 商务辅助服务</td><td>企业管理服务（含物业管理）、经纪代理服务（含货物运输代理、代理报关）、人力资源服务（含劳务派遣）、安全保护服务</td><td class="rate">6%</td><td>30408</td><td>货运代理以委托人名义代办手续、不承担承运人责任；以自己名义承担承运人责任的是无运输工具承运，按交通运输 9%</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>9 文化体育服务</td><td>文化服务、体育服务</td><td class="rate">6%</td><td>30701</td><td>游览场所经营索道、摆渡车、电瓶车、游船按文化服务；部分门票收入有免税规定</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>10 教育医疗服务</td><td>教育服务（学历教育、非学历教育、教育辅助）、医疗服务</td><td class="rate">6%</td><td>30702</td><td>医疗机构提供的医疗服务、学历教育学校提供的教育服务符合规定可免征；医疗服务中包含的药品、材料、救护车、病房住宿伙食随医疗服务</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>11 旅游娱乐服务</td><td>旅游服务、娱乐服务</td><td class="rate">6%</td><td>30703</td><td>旅游服务可按规定差额计税</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>12 餐饮住宿服务</td><td>餐饮服务、住宿服务</td><td class="rate">6%</td><td>30704</td><td>餐饮服务是「同时提供饮食和饮食场所」；餐饮企业销售现场制作的外卖食品按餐饮服务，外购预包装食品直接销售按货物</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>13 居民日常服务</td><td>市容市政管理、家政、婚庆、育养、殡葬、照料和护理、救助救济、美容美发、按摩、桑拿、氧吧、足疗、沐浴、洗染、摄影扩印等</td><td class="rate">6%</td><td>30705</td><td>面向居民个人及家庭日常生活需求；为企业商品宣传拍摄的广告摄影属广告服务，不属本类</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>14 加工修理修配服务</td><td>加工服务（委托方提供原料及主要材料，受托方制造货物收加工费）、修理修配服务（修复损伤或丧失功能的货物）</td><td class="rate">13%</td><td>30901 · 简称单独显示</td><td><b>2026 年由「劳务」并入服务，税率仍 13%</b>；对象是货物，不是建筑物构筑物（后者属建筑服务 9%）；设备运行后的维护保养属其他生产生活服务 6%</td></tr>
+      <tr><td class="cat">销售服务 · 生产生活服务</td><td>15 其他生产生活服务</td><td>上述列举以外的生产生活服务（兜底）</td><td class="rate">6%</td><td>30499</td><td>12366 明确：打印复印服务按此项；非工程性的植物养护等亦归此类。不要为「像」而错挂到建筑、居民日常等具体子目</td></tr>
+
+      <tr><td class="cat">销售无形资产</td><td>转让所有权或使用权</td><td>技术（专利技术、非专利技术）、商标、著作权、商誉、自然资源使用权（土地使用权、海域使用权、探矿权、采矿权、取水权等）、其他无形资产（基础设施资产经营权、公共事业特许权、配额、经营权含特许经营权／连锁经营权、经销权、分销权、代理权、会员权、席位权、网络游戏虚拟道具、域名、名称权、肖像权、冠名权、转会费等）</td><td class="rate">6%<br>土地使用权 9%</td><td>4xx · 无形资产</td><td>「其他权益性无形资产」已改称「其他无形资产」；加盟费／特许权使用费通常在此（经营权），不是货物也不是咨询费；判断关键是转让权利而非交付实物或服务成果</td></tr>
+      <tr><td class="cat">销售不动产</td><td>转让所有权</td><td>建筑物（住宅、商业营业用房、办公楼等）、构筑物（道路、桥梁、隧道、水坝等）</td><td class="rate">9%</td><td>5xx · 不动产</td><td>转让建筑物有限产权或永久使用权、转让在建建筑物／构筑物所有权、转让建筑物时一并转让所占土地使用权，均按销售不动产</td></tr>
+      <tr><td class="cat">零税率</td><td>出口及跨境</td><td>出口货物；向境外单位销售完全在境外消费的研发、合同能源管理、设计、广播影视制作发行、软件、电路设计及测试、信息系统、业务流程管理、离岸服务外包；向境外转让完全在境外使用的技术；国际运输、航天运输、对外修理修配</td><td class="rate">0%</td><td>—</td><td>需符合跨境应税交易与退（免）税管理规定；与免税不同，可按规定抵扣／退税</td></tr>
+      <tr><td class="cat">免税／不征税</td><td>非一般计税项目</td><td>免税：医疗机构医疗服务、学历教育服务、古旧图书、农业生产者销售自产农产品等（须单独核算，未单独核算不得享受）；不征税：工资薪金服务、行政事业性收费与政府性基金、征收征用补偿、存款利息</td><td class="rate">—</td><td>不征税项目 6xx（以系统为准）</td><td>免税与不征税均不得按应税项目开具专票；不征税项目应使用「未发生销售行为的不征税项目」类编码</td></tr>
+      <tr><td class="cat">简易计税</td><td>征收率</td><td>小规模纳税人及一般纳税人简易计税项目</td><td class="rate">3%（特殊 5%）</td><td>—</td><td>只改变计税方法与征收率，<b>不改变税目与编码的判定逻辑</b>；小规模现行优惠按当期政策执行</td></tr>
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:12px">注：30401–30408、30701–30705、30901、30499 为各地电子税务局知识库公示的「生产生活服务」常见子类编码，部分系统会再细分到 8～10 位（如 30704001）；不同开票系统细分位数可能不同，<b>一律以电子税务局实时编码库自动带出的编码与简称为准</b>。</p>
+</section>
+
+<section id="s5">
+  <h2>⑤ 高频易错业务对照表</h2>
+  <p class="lead">同一业务换个说法就容易选错大类。下表按「实质差别 → 正确归类」对照，可直接搜关键词。</p>
+  <table>
+    <thead><tr><th style="width:26%">业务场景</th><th style="width:18%">容易选错</th><th style="width:28%">正确归类</th><th style="width:9%">税率</th><th>判断关键</th></tr></thead>
+    <tbody>
+      <tr><td>配备操作人员的施工设备出租</td><td>有形动产租赁 13%</td><td>建筑服务</td><td class="rate">9%</td><td>出租方提供人员并承担作业，实质是工程作业</td></tr>
+      <tr><td>不配操作人员、只收固定租金的设备／车辆出租</td><td>建筑服务 9%</td><td>有形动产经营租赁</td><td class="rate">13%</td><td>仅让渡使用权，承租方自行支配</td></tr>
+      <tr><td>水路程租、期租／航空湿租</td><td>租赁 13%</td><td>交通运输服务</td><td class="rate">9%</td><td>配备操作人员、听候承租方调遣，属运输</td></tr>
+      <tr><td>水路光租／航空干租</td><td>交通运输 9%</td><td>有形动产经营租赁</td><td class="rate">13%</td><td>不配操作人员、不承担运输费用</td></tr>
+      <tr><td>无运输工具承运业务</td><td>货运代理 6%</td><td>交通运输服务</td><td class="rate">9%</td><td>以承运人身份签合同、收运费、承担承运人责任</td></tr>
+      <tr><td>货物运输代理</td><td>交通运输 9%</td><td>商务辅助服务 · 经纪代理</td><td class="rate">6%</td><td>以委托人名义代办手续，不承担承运人责任</td></tr>
+      <tr><td>房屋、构筑物修补加固</td><td>修理修配 13%</td><td>建筑服务 · 修缮服务</td><td class="rate">9%</td><td>对象是建筑物构筑物</td></tr>
+      <tr><td>机器设备故障修复</td><td>建筑修缮 9%</td><td>加工修理修配服务</td><td class="rate">13%</td><td>对象是损伤／丧失功能的货物</td></tr>
+      <tr><td>设备投入运行后的日常维护保养</td><td>修理修配 13%</td><td>其他生产生活服务</td><td class="rate">6%</td><td>未发生「修复损伤恢复原状」，属维护性服务</td></tr>
+      <tr><td>园林绿化工程施工</td><td>居民日常／其他生产生活 6%</td><td>建筑服务 · 其他建筑服务</td><td class="rate">9%</td><td>属于工程作业；单纯非工程性植物养护走生产生活服务 6%</td></tr>
+      <tr><td>建筑劳务外包、清包工</td><td>生产生活服务 6%</td><td>建筑服务（按工程／安装／其他建筑细分）</td><td class="rate">9%</td><td>税务机关已列为高频风险点：类目选错会导致税率适用错误</td></tr>
+      <tr><td>餐饮企业现场制作的外卖食品</td><td>销售货物 13%／9%</td><td>餐饮住宿服务 · 餐饮服务</td><td class="rate">6%</td><td>同时提供饮食和制作服务；外购预包装食品直接转售按货物</td></tr>
+      <tr><td>广告位出租（楼宇、车辆、灯箱位）</td><td>广告服务 6%</td><td>经营租赁（不动产 9%／有形动产 13%）</td><td class="rate">9%／13%</td><td>让渡位置使用权；而广告代理、制作、发布、播映属文化创意 · 广告服务 6%</td></tr>
+      <tr><td>酒店提供会议场地及配套服务</td><td>住宿／不动产租赁</td><td>文化创意服务 · 会议展览服务</td><td class="rate">6%</td><td>注释明确按会议展览服务</td></tr>
+      <tr><td>快递服务</td><td>交通运输 9%</td><td>物流辅助服务 · 收派服务</td><td class="rate">6%</td><td>收寄＋分拣＋运输＋投递一体；仅提供运输的按交通运输 9%</td></tr>
+      <tr><td>停车费、过路费／过桥费／过闸费</td><td>其他服务 6%</td><td>不动产经营租赁</td><td class="rate">9%</td><td>注释明确列举</td></tr>
+      <tr><td>加盟费、特许权使用费、经营权转让</td><td>咨询费／货物</td><td>销售无形资产 · 其他无形资产（经营权／特许经营权）</td><td class="rate">6%</td><td>税率可能同为 6%，但税目与编码不同，影响优惠适用与统计口径</td></tr>
+      <tr><td>软件相关三种形态</td><td>一律按信息技术服务 6%</td><td>交付软件产品载体按货物 13%（符合条件享实际税负超 3% 即征即退）；提供开发／维护／测试按信息技术服务 6%；转让软件著作权／技术按无形资产 6%</td><td class="rate">13%／6%</td><td>看转移的是载体所有权、服务成果，还是权利本身</td></tr>
+      <tr><td>手机流量、短信彩信、宽带接入</td><td>增值电信 6%</td><td>基础电信服务</td><td class="rate">9%</td><td>2026 年第 9 号公告调整，务必更新项目信息</td></tr>
+      <tr><td>打印复印服务</td><td>销售货物／印刷服务</td><td>其他生产生活服务</td><td class="rate">6%</td><td>12366 答复明确</td></tr>
+      <tr><td>摄影服务</td><td>一律居民日常服务</td><td>为居民个人及家庭：居民日常服务 6%；为企业商品宣传：文化创意 · 广告服务 6%</td><td class="rate">6%</td><td>看服务对象与用途，不是看「摄影」二字</td></tr>
+      <tr><td>软件＋安装维护培训；自产货物＋安装；充换电＋服务费；租赁＋信息技术服务费</td><td>分别按 13%／9%／6% 拆开</td><td>一项交易含两个以上税率，按<b>主要业务</b>：软件、货物、电力、租赁的税率与编码</td><td class="rate">按主业</td><td>法第十三条 + 实施条例第十条主附关系 + 2026 年第 13 号公告列举</td></tr>
+      <tr><td>同一合同分别约定设计／设备／施工并分别计价</td><td>整单按最低税率</td><td>兼营：分别核算、分行开票、各自适用税率；未分别核算从高</td><td class="rate">从高</td><td>法第十二条；合同拆分与分别核算是前提，单纯打包开票不成立</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s6">
+  <h2>⑥ 开票实操与常见报错处理</h2>
+  <h3>临时救急（零星开票）</h3>
+  <ul>
+    <li>进入电子税务局【蓝字发票开具】，<b>不要复制旧发票</b>，清空旧商品信息；</li>
+    <li>在「项目名称」栏输入业务关键词（如「餐饮」「住宿」「咨询」「广告」「租赁」「建筑」），回车让系统自动匹配最新编码；</li>
+    <li>核对自动带出的商品简称（服务类应为「生产生活服务」，加工修理修配服务单独显示）和税率，确认无误后开具。</li>
+  </ul>
+  <h3>批量根治（常用项目）</h3>
+  <ul>
+    <li>路径：【我要办税】→【发票业务／发票使用】→【开票信息维护】→【项目信息维护】；</li>
+    <li>筛选旧项目（原「现代服务」「生活服务」「劳务」），逐个或批量【修改】，删除原编码，依次选择「销售服务 → 生产生活服务 → 对应子目」，或点搜索图标手动赋码，保存；</li>
+    <li>删除已失效的旧项目档案，避免后续误选；保存后回开票界面重新选择更新后的项目信息。</li>
+  </ul>
+  <div class="box"><b>常见报错：</b>「第一行商品简称不合法，合法值为：生产生活服务」「发票开具所使用的商品编码未查询到所对应的项目信息」「旧编码餐饮服务／咨询服务无法通过校验」——均为旧编码或旧简称未更新所致，按上述两条路径重新赋码即可，不是系统故障。</div>
+  <div class="box ok"><b>申报表衔接：</b>国家税务总局公告 2026 年第 6 号调整了填报口径：一般纳税人主表第 3 栏「应税劳务销售额」、第 10 栏「免税劳务销售额」中的「劳务」现指加工修理修配服务；附列资料（一）中「劳务」指加工修理修配服务，「服务」不含加工修理修配服务；小规模主表「货物及劳务」列的「劳务」亦指加工修理修配服务。开票归类与申报口径要一致。</div>
+</section>
+
+<section id="s7">
+  <h2>⑦ 政策依据与来源</h2>
+  <ul>
+    <li>《中华人民共和国增值税法》（主席令第四十一号，2026-01-01 施行）第 3、4、5、6、12、13 条 — <a href="https://shanghai.chinatax.gov.cn/zcfw/zcfgk/zzs/202412/t474694.html" target="_blank">全文</a></li>
+    <li>《中华人民共和国增值税法实施条例》（国务院令第 826 号）第 2 条（货物／服务／无形资产／不动产定义）、第 10 条（主要业务与主附关系）— <a href="https://12366.chinatax.gov.cn/fwtz/print?bh=0000000002025123100001&iszs=1" target="_blank">12366 释义</a></li>
+    <li>《财政部 税务总局关于增值税征税具体范围有关事项的公告》（2026 年第 9 号）：附件 1《适用 9% 增值税税率货物范围注释》、附件 2《销售服务、无形资产、不动产注释》— <a href="https://www.jinan.gov.cn/col/col118356/art/2026/art_f1f7a05c20f149feace4f52a00efed8b.html" target="_blank">公告全文</a> · <a href="https://www.mof.gov.cn/jrttts/202602/P020260203333744980975.pdf" target="_blank">附件 2 PDF（财政部）</a></li>
+    <li>《财政部 税务总局关于增值税进项税额抵扣等有关事项的公告》（2026 年第 13 号）第三条：一项应税交易涉及两个以上税率的四类情形 — <a href="https://12366.chinatax.gov.cn/fwtz/print?bh=0000000002025123100019&iszs=1" target="_blank">12366 释义</a></li>
+    <li>《国家税务总局关于调整增值税纳税申报有关事项的公告》（2026 年第 6 号）：申报表「劳务」口径调整</li>
+    <li>《国家税务总局关于增值税发票管理若干事项的公告》（2017 年第 45 号）：商品和服务税收分类编码简称在票面自动显示</li>
+    <li>编码升级与报错处理：青岛市税务局 <a href="http://qingdao.chinatax.gov.cn/ssfg2019/cjwt/cjwtqt/202606/t20260605_104956.html" target="_blank">答复 725</a>、湖南省税务局 <a href="https://hunan.chinatax.gov.cn/sy/county/20190719079148/show/20260807292580" target="_blank">大祥税务落地报道</a>、电子税务局知识库 <a href="https://znhd.neimenggu.chinatax.gov.cn:8443/znhdzsknsrd/detail?id=714681" target="_blank">编码变化问答</a></li>
+    <li>编码选择方法与检索技巧：电子税务局知识库 <a href="https://znhd.neimenggu.chinatax.gov.cn:8443/znhdzsknsrd/detail?id=609023" target="_blank">商品和服务税收分类与编码如何进行选择</a>；混合销售／兼营辨析 <a href="https://www.chinatax.gov.cn/chinatax/n810356/n3010387/c5168797/content.html" target="_blank">税务总局问答</a></li>
+  </ul>
+  <div class="box"><b>使用提醒：</b>本表为实务速查工具，税率与子目依据 2026 年第 9 号公告整理；具体编码位数、票面简称以电子税务局实时编码库为准。边界模糊或金额重大的业务，建议携带合同与业务资料向主管税务机关或 12366 确认，并留存判断依据。</div>
+</section>
+
+<footer>增值税税目判断与开票编码速查 · 整理于 2026-12-09 · 仅供实务参考</footer>
+</div>
+<script>
+var rows=[].slice.call(document.querySelectorAll('table tbody tr'));
+rows.forEach(function(tr){tr.dataset.s=tr.textContent.replace(/\s+/g,' ').toLowerCase()});
+var q=document.getElementById('q'),cnt=document.getElementById('cnt');
+function run(){var k=q.value.trim().toLowerCase(),n=0;rows.forEach(function(tr){var hit=!k||tr.dataset.s.indexOf(k)>-1;tr.style.display=hit?'':'none';if(hit)n++});cnt.textContent=k?'匹配 '+n+' 行':''}
+q.addEventListener('input',run);
+document.getElementById('reset').addEventListener('click',function(){q.value='';run();q.focus()});
+</script>
+</body>
+</html>

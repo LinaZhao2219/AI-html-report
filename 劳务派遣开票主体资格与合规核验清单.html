@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>劳务派遣开票主体资格与合规核验清单（2026 新法版）</title>
+<style>
+:root{--bg:#f7f8fa;--card:#fff;--tx:#1f2329;--mut:#646a73;--line:#e5e6eb;--blue:#245bdb;--blue-bg:#eef3ff;--green:#0f7b4f;--green-bg:#eaf7f0;--amber:#a35b00;--amber-bg:#fff5e6;--red:#c0342b;--red-bg:#fdeceb}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 20px 64px;background:var(--bg);color:var(--tx);font:14px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto}
+h1{font-size:24px;margin:0 0 8px;font-weight:600}
+.sub{color:var(--mut);font-size:13px;margin-bottom:18px}
+.lead{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:8px;padding:16px 20px;margin-bottom:20px}
+.lead b{color:var(--blue)}
+.bar{position:sticky;top:0;z-index:9;background:var(--bg);padding:10px 0 14px;margin-bottom:6px}
+#q{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:8px;font-size:14px;background:var(--card);color:var(--tx);outline:none}
+#q:focus{border-color:var(--blue)}
+.cnt{font-size:12px;color:var(--mut);padding:4px 2px 0}
+section{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin-bottom:16px}
+h2{font-size:16px;margin:0 0 4px;font-weight:600}
+h2 .n{color:var(--blue);font-size:13px;margin-right:8px}
+.desc{color:var(--mut);font-size:13px;margin:0 0 14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:#f2f4f7;font-weight:600;white-space:nowrap}
+td.k{font-weight:600;white-space:nowrap;background:#fafbfc}
+tr[data-search]{transition:opacity .15s}
+.tag{display:inline-block;padding:1px 8px;border-radius:4px;font-size:12px;font-weight:600;white-space:nowrap}
+.t-ok{background:var(--green-bg);color:var(--green)}
+.t-no{background:var(--red-bg);color:var(--red)}
+.t-warn{background:var(--amber-bg);color:var(--amber)}
+.t-info{background:var(--blue-bg);color:var(--blue)}
+ul,ol{margin:8px 0 0;padding-left:22px}
+li{margin:5px 0}
+code{background:#f2f4f7;border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:12px;font-family:Consolas,Monaco,monospace}
+.note{background:var(--amber-bg);border:1px solid #f0dcb8;border-radius:8px;padding:12px 16px;margin-top:14px;font-size:13px}
+.note b{color:var(--amber)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}
+.card{border:1px solid var(--line);border-radius:8px;padding:13px 15px;background:#fafbfc}
+.card h3{margin:0 0 6px;font-size:14px;font-weight:600}
+.card p{margin:0;font-size:13px;color:var(--mut)}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.hide{display:none}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:24px;line-height:1.8}
+@media print{body{background:#fff;padding:0}.bar{position:static}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>劳务派遣开票主体资格与合规核验清单</h1>
+<div class="sub">现行口径：2026-01-01 起《增值税法》及财政部 税务总局公告 2026 年第 9 号、第 10 号 · 整理于 2026-12-09</div>
+
+<div class="lead">
+<b>一句话结论：</b>"能开劳务派遣发票""能按差额计税""能合法经营劳务派遣"是三件事，门槛依次抬高。2026 年第 10 号公告第四条第五项把<b>《劳务派遣经营许可证》写进了"劳务派遣服务"的税法定义</b>——没有这张证，你提供的就不是税法意义上的劳务派遣服务，不得扣除代付的工资社保公积金，只能按全额 6%（小规模 3%，2027 年底前减按 1%）计税；而且从《劳动合同法》看，无证经营该业务本身就属违法。
+</div>
+
+<div class="bar">
+<input id="q" type="search" placeholder="搜索关键词：许可证 / 差额 / 分公司 / 小规模 / 外包 / 编码 / 扣除额 / 保安 …">
+<div class="cnt" id="cnt"></div>
+</div>
+
+<section>
+<h2><span class="n">01</span>三个层次，先分清</h2>
+<p class="desc">很多争议来自把这三层混为一谈。</p>
+<div class="grid">
+<div class="card" data-search><h3>① 能开这个品名的发票</h3><p>以真实发生的应税交易为准，票面品名、编码、税率必须与合同标的和业务实质一致。2026 年 5 月底编码库升级后，服务类票面简称统一为"生产生活服务"。</p></div>
+<div class="card" data-search><h3>② 能按差额扣除代付薪酬</h3><p>必须同时满足：持证 + 一般纳税人 + 业务确为派遣 + 同票列明 + 凭证齐全。缺一项就不得扣除，按全额计税。</p></div>
+<div class="card" data-search><h3>③ 能合法经营这项业务</h3><p>劳务派遣是<b>前置行政许可</b>项目，不是普通的"营业执照超经营范围"。未经许可任何单位和个人不得经营，罚则是没收违法所得并处 1–5 倍罚款。</p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="n">02</span>开票主体的四个硬条件</h2>
+<p class="desc">逐条自查；第 1 条是 2026 年新规最核心的变化。</p>
+<table>
+<thead><tr><th style="width:150px">条件</th><th>具体要求</th><th style="width:110px">缺了会怎样</th><th style="width:230px">依据</th></tr></thead>
+<tbody>
+<tr data-search><td class="k">1. 经营资质</td><td>取得<b>《劳务派遣经营许可证》</b>且在有效期内。公告原文定义："劳务派遣服务，是指取得《劳务派遣经营许可证》的劳务派遣公司……将员工派遣至用工单位，接受用工单位管理并为其工作的服务。"<br>保安服务公司须取得<b>《保安服务许可证》</b>，其安全保护服务（含武装守护押运）比照执行。</td><td><span class="tag t-no">不得差额</span><br>按全额计税；且无证经营本身违法</td><td>财税 2026 年第 10 号公告第四条（五）<br>《劳动合同法》第 57 条<br>人社部令第 19 号第 6、31 条</td></tr>
+<tr data-search><td class="k">2. 许可状态</td><td>许可证<b>有效期 3 年</b>，届满 60 日前申请延续；名称、住所、法定代表人、注册资本变更须办变更。<br><b>分公司</b>：总公司持证且分公司已向所在地人社部门备案 → 分公司可适用差额；<b>未备案 → 总公司可以，分公司不可以</b>。<br><b>子公司</b>：独立法人，须自行申请许可。</td><td><span class="tag t-warn">资质中断</span><br>临期未续或分公司未备案，当期不得扣除</td><td>人社部令第 19 号第 14、18、21 条<br>10 号公告官方解读</td></tr>
+<tr data-search><td class="k">3. 纳税人身份</td><td><b>仅一般纳税人</b>可适用差额扣除（第四条第五项的主语就是"一般纳税人"），适用 6% 一般计税、可抵进项。<br><b>小规模纳税人自 2026 年起取消差额</b>，全额按 3% 征收率，2026-01-01 至 2027-12-31 减按 1%。</td><td><span class="tag t-warn">身份不符</span><br>误按 5% 差额开票须红冲重开</td><td>10 号公告第四条（五）、云南/山东税务 2026 提示</td></tr>
+<tr data-search><td class="k">4. 业务实质</td><td>须是"<b>对人</b>"的派遣：派遣公司与被派遣员工建立劳动关系，<b>用工单位直接指挥管理</b>，按人头/工时结算，用工单位承担实际用工责任。<br>若按工作量或交付成果结算、发包方不直接管人 → 属服务外包/劳务外包（"对事"）；若只代发薪、代缴社保、代办人事 → 属人力资源外包（经纪代理）。后两者<b>不能开劳务派遣服务</b>。</td><td><span class="tag t-no">品名错配</span><br>错用编码可能被系统拦截，错享差额会被追缴</td><td>9 号公告附件 2"人力资源服务"注释<br>云南税务《人力资源行业税收政策提示》</td></tr>
+</tbody>
+</table>
+<div class="note"><b>关于"经营范围"：</b>税务上发票开具以真实发生的应税交易为准，一般不因营业执照未列明而当然禁止；但劳务派遣属<b>前置许可经营</b>，风险不在"能不能开票"，而在"有没有资格经营这张票对应的业务"。未持证却以"劳务派遣服务"品名开票并申报差额，等于在票面自证无证经营。</div>
+</section>
+
+<section>
+<h2><span class="n">03</span>三种用工模式对照（先看业务，再定品名）</h2>
+<p class="desc">2026 年第 9 号公告把人力资源服务范围收窄为"公共就业、劳务派遣、人才委托招聘等"，劳动力外包不再归入人力资源服务，开票税目必须匹配真实场景。</p>
+<table>
+<thead><tr><th style="width:130px">模式</th><th>谁管人 / 怎么结算</th><th>2026 税目与票面</th><th>计税</th></tr></thead>
+<tbody>
+<tr data-search><td class="k">劳务派遣（对人）</td><td>用工单位直接管理派遣员工；按人头、工时结算；派遣公司与员工有劳动关系</td><td>生产生活服务 → 商务辅助服务 → 人力资源服务 → <b>劳务派遣服务</b>；编码 <code>3040803010000000000</code>（大类 30408）；票面 <code>*生产生活服务*劳务派遣服务</code></td><td>一般纳税人 6%，可差额；小规模 3%（现减按 1%），全额</td></tr>
+<tr data-search><td class="k">服务 / 劳务外包（对事）</td><td>发包方不直接管理外包方员工，工作组织与工时由承包方安排；按工作量、成果结算</td><td><b>按外包的具体业务内容定税目</b>：保洁/绿化→居民日常服务，建筑作业→建筑服务 9%，加工维修→加工修理修配 13%，一般服务→对应 6% 子目。<b>不得开"劳务派遣服务"</b></td><td>按对应税目全额计税，<b>无差额扣除</b></td></tr>
+<tr data-search><td class="k">人力资源外包（人事代理）</td><td>客户单位与员工建立劳动关系；服务方仅受托招聘、代发薪、代缴社保公积金、档案管理等</td><td>经纪代理服务；<b>仅就收取的服务费开票</b>，代收代付资金不计入销售额</td><td>一般纳税人 6%；小规模 3%（现减按 1%）</td></tr>
+</tbody>
+</table>
+<div class="note"><b>提示：</b>部分旧教程仍写"现代服务—人力资源服务"。2026-05-30 起开票系统编码库已升级，原"现代服务/生活服务"合并为<b>生产生活服务</b>，沿用旧简称会提示"商品简称不合法"导致开票报错。到【我要办税】→【发票使用】→【开票信息维护】→【项目信息维护】重新赋码即可。</div>
+</section>
+
+<section>
+<h2><span class="n">04</span>2026 现行计税与开票参数</h2>
+<p class="desc">差额政策执行期：<b>2026-01-01 至 2027-12-31</b>。</p>
+<table>
+<thead><tr><th style="width:180px">主体</th><th style="width:130px">税率 / 征收率</th><th>销售额口径</th><th>开票方式</th></tr></thead>
+<tbody>
+<tr data-search><td class="k">持证 · 一般纳税人</td><td><span class="tag t-info">6% 一般计税</span></td><td>(含税销售额 − 代付工资、福利、社保、公积金) ÷ 1.06 × 6% − 可抵扣进项</td><td><b>差额征税—差额开票</b>，专票/普票均可；下游按票面税额抵扣</td></tr>
+<tr data-search><td class="k">持证 · 小规模纳税人</td><td><span class="tag t-info">3%，现减按 1%</span></td><td><b>全额</b>（全部价款和价外费用），不得扣除代付薪酬</td><td>普通方式全额开票，不走差额开票模块</td></tr>
+<tr data-search><td class="k">无许可证公司</td><td><span class="tag t-warn">6% / 3%（1%）</span></td><td><b>全额</b>，不得适用劳务派遣差额扣除；且应按业务实质改用正确税目</td><td>不得冒用劳务派遣品名套差额</td></tr>
+<tr data-search><td class="k">持《保安服务许可证》公司</td><td><span class="tag t-info">同上</span></td><td>安全保护服务（含武装守护押运）比照劳务派遣政策执行</td><td>比照执行，同样须"同票列明"</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2><span class="n">05</span>差额开票操作与票面要素</h2>
+<p class="desc">一般纳税人适用差额扣除的，<b>必须</b>通过电子发票服务平台的"差额征税—差额开票"功能开具。</p>
+<ol>
+<li data-search><b>项目信息维护</b>：【我要办税】→【发票使用】→【开票信息维护】→【项目信息维护】，手动赋码选"生产生活服务 → 商务辅助服务 → 人力资源服务 → 劳务派遣服务"，<b>「优惠政策及简易计税」选"否"</b>，税率 6%，保存。</li>
+<li data-search><b>蓝字发票开具</b>：【立即开票】，票类选专票或普票，"差额征税"下拉选<b>「差额征税—差额开票」</b>。</li>
+<li data-search><b>差额录入</b>：填写"含税销售额"，用手工录入 / 勾选录入 / 模板录入填入扣除额与凭证类型（工资、社保、公积金记录），保存并继续。</li>
+<li data-search><b>开具</b>：核对后点击"发票开具"，系统自动算出不含税金额与税额。</li>
+</ol>
+<div class="grid">
+<div class="card" data-search><h3>票面应有的四个特征</h3><p>① 左上角标注"差额征税-差额开票"；② 税率/征收率栏显示 <code>***</code>；③ 备注栏显示"扣除额：X 元"；④ 税额 =（含税销售额 − 扣除额）÷1.06×6%。</p></div>
+<div class="card" data-search><h3>唯一允许的扣除项</h3><p>代用工单位支付给派遣员工的<b>工资、福利、社会保险费、住房公积金</b>。企业管理费、办公费、场地租赁费、招聘费等一律不得扣除。</p></div>
+<div class="card" data-search><h3>合法有效凭证</h3><p>工资/福利支付记录、社保缴费记录、公积金缴存记录，<b>留存备查</b>；无凭证不得扣除。上述凭证若属增值税扣税凭证，其进项税额不得再抵扣。</p></div>
+<div class="card" data-search><h3>"同票列明"是硬要求</h3><p>全部含税销售额和扣除价款<b>必须在同一张发票上分别列明</b>，否则不得扣除。分两张票开、扣除项另开收据或零税率发票，均不合规。</p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="n">06</span>用工单位收票核验清单（付款方视角）</h2>
+<p class="desc">拿到一张"劳务派遣服务"发票，按这七项核对；金额较大或首次合作建议留存对方证照复印件。</p>
+<table>
+<thead><tr><th style="width:42px">#</th><th style="width:180px">核什么</th><th>合格标准</th></tr></thead>
+<tbody>
+<tr data-search><td>1</td><td class="k">许可证</td><td>索取《劳务派遣经营许可证》（或《保安服务许可证》）复印件，核对单位名称与开票方一致、在 3 年有效期内、许可事项相符。</td></tr>
+<tr data-search><td>2</td><td class="k">开票主体</td><td>发票销售方名称 = 持证人；若为分公司开票，确认已向所在地人社部门备案。</td></tr>
+<tr data-search><td>3</td><td class="k">合同一致性</td><td>签的是劳务派遣协议（非外包/人事代理合同），约定由本单位直接管理派遣员工、按人头结算。</td></tr>
+<tr data-search><td>4</td><td class="k">票面品名与编码</td><td><code>*生产生活服务*劳务派遣服务</code>，编码 3040803 开头；出现"现代服务""人力资源外包""劳务费"等旧/混用品名要问清。</td></tr>
+<tr data-search><td>5</td><td class="k">差额标识</td><td>专票左上角"差额征税-差额开票"、税率 <code>***</code>、备注"扣除额：X 元"三者同时具备；只开一张全额 6% 票也合规，但不代表对方已扣税，别自行按差额入账。</td></tr>
+<tr data-search><td>6</td><td class="k">款项与凭证链</td><td>代付工资社保部分有工资表、银行回单、社保/公积金缴存单支撑；增值税年度扣除额与个税申报工资薪金差异过大是风险信号。</td></tr>
+<tr data-search><td>7</td><td class="k">企业所得税处理</td><td>按协议<b>直接支付给劳务派遣公司</b>的费用 → 作为劳务费支出；<b>直接支付给员工个人</b>的费用 → 作为工资薪金支出和职工福利费支出，其中工资薪金部分可计入工资薪金总额基数。</td></tr>
+</tbody>
+</table>
+</section>
+
+<section>
+<h2><span class="n">07</span>高频踩坑清单</h2>
+<ul>
+<li data-search><b>无证的人力资源公司、管理咨询公司</b>仅凭一份"劳务外包合同"就按劳务派遣差额申报——这是官方解读点名的头号常见误区，面临补税 + 滞纳金。</li>
+<li data-search>把销售额开一张票、代付工资社保另开收据或零税率发票 → <b>不符合"同票列明"，不得扣除</b>。</li>
+<li data-search>2026 年 1 月 1 日后仍按 <b>5% 简易差额</b>开票（旧财税〔2016〕47 号已停止执行）→ 需红冲后按 6% 差额开票重开。</li>
+<li data-search>小规模纳税人继续按 5% 差额开票 → 2026 年起差额资格已取消，只能全额 3%（现减按 1%）。</li>
+<li data-search>总公司持证、<b>分公司未备案</b>却由分公司开差额票 → 分公司不得适用差额。</li>
+<li data-search>把管理费、招聘费、场地租金塞进扣除额，或虚构工资表 → 增值税差额违规，同时影响企业所得税税前扣除真实性。</li>
+<li data-search>把"对事"的保洁、保安、产线外包、IT 外包等按劳务派遣开票套差额 → 应按外包业务实质定税目，2026 年编码库升级后易被系统拦截。</li>
+<li data-search>许可证临期未续、被吊销或注销仍继续开差额票 → 资质中断期间不得扣除。</li>
+</ul>
+</section>
+
+<section>
+<h2><span class="n">08</span>政策依据</h2>
+<ul>
+<li data-search><a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5247434/content.html" target="_blank">《财政部 税务总局关于增值税法施行后增值税优惠政策衔接事项的公告》（2026 年第 10 号）</a>——第四条（五）定义与差额、第（十一）项凭证、第（十二）项同票列明；第六条旧政策停止执行。</li>
+<li data-search><a href="https://yunnan.chinatax.gov.cn/art/2026/11/3/art_3974_92156.html" target="_blank">国家税务总局云南省税务局《人力资源行业税收政策提示》（2026-11-03）</a>——三种用工模式区分、新老政策变化、项目信息维护路径。</li>
+<li data-search><a href="https://shandong.chinatax.gov.cn/art/2026/5/22/art_17635_1451646.html" target="_blank">山东省税务局《每周热点第 67 期：劳务派遣热点问题》</a>——一般/小规模计税、保安公司比照、企业所得税扣除。</li>
+<li data-search><a href="https://www.beijing.gov.cn/fuwu/lqfw/gggs/202611/t20261126_4958489.html" target="_blank">北京市政务网《劳务派遣服务享受差额征税，这 3 个要点要注意》</a>——资质、同票列明、凭证三关及分公司备案规则。</li>
+<li data-search><a href="https://www.gd.gov.cn/zwgk/wjk/zcfgk/content/post_2532230.html" target="_blank">《劳务派遣行政许可实施办法》（人社部令第 19 号）</a>——第 6、7、14、18、21、31 条：许可条件（注册资本 ≥ 200 万元等）、3 年有效期、分公司备案、无证经营罚则。</li>
+<li data-search>《中华人民共和国劳动合同法》第 57 条；《财政部 税务总局关于增值税征税具体范围有关事项的公告》（2026 年第 9 号）附件 2 人力资源服务注释。</li>
+</ul>
+<div class="note"><b>免责提示：</b>具体编码位数、票面简称与差额开票入口以电子税务局实时编码库为准；边界模糊、跨期合同或金额重大的业务，建议携合同与证照向主管税务机关或 12366 确认并留存判断依据。</div>
+</section>
+
+<div class="foot">本清单为实务速查整理，不构成税务或法律意见 · 与《增值税税目判断与开票编码速查》《一般纳税人简易计税事项速查》同系列</div>
+</div>
+<script>
+(function(){
+  var q=document.getElementById('q'),cnt=document.getElementById('cnt');
+  var items=[].slice.call(document.querySelectorAll('[data-search]'));
+  function run(){
+    var v=q.value.trim().toLowerCase(),n=0;
+    items.forEach(function(el){
+      var hit=!v||el.textContent.toLowerCase().indexOf(v)>-1;
+      el.classList.toggle('hide',!hit);
+      if(hit)n++;
+    });
+    cnt.textContent=v?('匹配 '+n+' 条内容'):('共 '+items.length+' 条可检索内容 · 输入关键词筛选');
+  }
+  q.addEventListener('input',run);run();
+})();
+</script>
+</body>
+</html>

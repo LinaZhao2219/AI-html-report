@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一般纳税人简易计税事项速查（2026 新法版）</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1a2230;--sub:#5b6676;--line:#e2e6ed;--accent:#1d5fbf;--warn:#b3401f;--warnbg:#fff3ee;--ok:#1d6b4f;--okbg:#eef7f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.7 -apple-system,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 22px 70px}
+header{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px 28px}
+h1{margin:0 0 8px;font-size:24px;font-weight:600}
+.meta{color:var(--sub);font-size:13px}
+.notice{margin-top:18px;background:var(--warnbg);border-left:4px solid var(--warn);padding:12px 16px;border-radius:6px;color:#7d3018;font-size:13px}
+.notice b{color:var(--warn)}
+.okbox{margin-top:12px;background:var(--okbg);border-left:4px solid var(--ok);padding:12px 16px;border-radius:6px;color:#175c43;font-size:13px}
+nav{position:sticky;top:0;z-index:9;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:16px 0;padding:10px 14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px}
+nav a{color:var(--accent);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.toolbar{display:flex;align-items:center;gap:10px;margin:0 0 16px;flex-wrap:wrap}
+input[type=search]{flex:1;min-width:260px;padding:10px 14px;border:1px solid var(--line);border-radius:8px;font-size:14px;background:var(--card);color:var(--ink)}
+button{padding:9px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);cursor:pointer;font-size:13px}
+button:hover{border-color:var(--accent);color:var(--accent)}
+#cnt{color:var(--sub);font-size:13px}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 26px;margin:0 0 18px}
+h2{margin:0 0 6px;font-size:19px;font-weight:600;border-left:4px solid var(--accent);padding-left:10px}
+h3{margin:22px 0 8px;font-size:15px;font-weight:600}
+.lead{color:var(--sub);font-size:13px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fbfcfe}
+.card b{font-size:14px}
+.card p{margin:8px 0 0;color:var(--sub);font-size:13px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{border:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+th{background:#f0f3f8;font-weight:600}
+tbody tr:nth-child(even){background:#fafbfd}
+td.rate{white-space:nowrap;font-weight:600;color:var(--accent)}
+td.no{white-space:nowrap;color:var(--sub);width:34px}
+.tag{display:inline-block;padding:1px 7px;border-radius:5px;font-size:12px;background:#eef3fb;color:var(--accent)}
+.tag.r{background:#fdeeea;color:var(--warn)}
+.tag.g{background:var(--okbg);color:var(--ok)}
+.box{background:#fbfcfe;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:12px}
+ul{margin:8px 0 0;padding-left:20px}
+li{margin:4px 0}
+code{background:#f0f3f8;padding:1px 5px;border-radius:4px;font-size:12px}
+.small{font-size:12px;color:var(--sub)}
+a{color:var(--accent)}
+footer{color:var(--sub);font-size:12px;text-align:center;padding:10px}
+@media print{nav,.toolbar{display:none}section{break-inside:avoid}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>一般纳税人简易计税事项速查</h1>
+  <div class="meta">2026 年新法版 · 依据《增值税法》及其实施条例、《财政部 税务总局公告 2026 年第 10 号》 · 整理日期：2026-12-09</div>
+  <div class="notice"><b>先纠正一个常见误解：</b>一般纳税人<b>原则上必须一般计税</b>（法第八条），简易计税是例外，且<b>不是「所有一般纳税人都能享受」</b>——只有发生政策清单内的特定应税交易才可以<b>选择</b>适用。真正几乎家家都可能遇到的只有两类：销售自己使用过且不得抵扣、未抵扣进项税额的固定资产，以及销售旧货。</div>
+  <div class="okbox"><b>三个时间/数字要记牢：</b>《增值税法》第十一条把简易计税征收率法定为 <b>3%</b>；2026 年第 10 号公告另列 <b>5%</b> 的过渡项目，执行期均为 <b>2026-01-01 至 2027-12-31</b>；选择简易计税后 <b>36 个月</b>内不得变更。</div>
+</header>
+
+<nav>
+  <a href="#s1">① 总规则</a>
+  <a href="#s2">② 3% 清单（14+1 项）</a>
+  <a href="#s3">③ 5% 清单（6 项）</a>
+  <a href="#s4">④ 减按征收率（4 类）</a>
+  <a href="#s5">⑤ 2026 起不再适用</a>
+  <a href="#s6">⑥ 配套差额扣除</a>
+  <a href="#s7">⑦ 实操要点与依据</a>
+</nav>
+
+<div class="toolbar">
+  <input type="search" id="q" placeholder="搜业务：混凝土、劳务派遣、不动产、旧货、甲供、图书、清包工…">
+  <button id="reset">重置</button>
+  <span id="cnt"></span>
+</div>
+
+<section id="s1">
+  <h2>① 总规则：谁能选、怎么选、选了之后</h2>
+  <div class="grid">
+    <div class="card"><b>法律框架</b><p>《增值税法》第八条：纳税人发生应税交易应当按一般计税方法；第十一条：适用简易计税方法的征收率为 3%。具体项目由《财政部 税务总局关于增值税法施行后增值税优惠政策衔接事项的公告》（2026 年第 10 号）第三条列明。一般纳税人若不在清单内，一律按适用税率（13%/9%/6%）一般计税并抵扣进项。</p></div>
+    <div class="card"><b>是「可以选择」，不是自动享受</b><p>10 号公告三（一）（二）（三）均为「可以选择适用简易计税方法」。不选择就按一般计税；选择后对应业务的进项税额<b>不得抵扣</b>，需分别核算，否则从高适用税率（法第十二条）。</p></div>
+    <div class="card"><b>选择单位：按项目还是按全部</b><p>三（四）1：一般纳税人销售自行开发的房地产项目、提供建筑服务，<b>可以按房地产开发项目、工程建设项目分别选择</b>；除这两种情形外，应当就<b>同一简易计税方法项目的全部应税交易一并选择</b>，不能只对部分客户/部分收入简易。</p></div>
+    <div class="card"><b>36 个月锁定</b><p>三（四）2：自选择适用简易计税方法当月起，36 个月内不得变更；期限届满后，自选择适用一般计税方法当月起，36 个月内不得再选择简易。选之前要测算进项与下游开票影响。</p></div>
+    <div class="card"><b>销售额换算</b><p>三（四）3：<code>销售额 = 含税销售额 ÷ (1 + 规定征收率)</code>。减按 2% 的，深圳税务明确按 <code>÷(1+2%)</code> 计算；减按 0.5% 的二手车经销按 <code>÷(1+0.5%)</code>。</p></div>
+    <div class="card"><b>过渡期</b><p>三（一）3% 项目与三（二）5% 项目，执行期均为 <b>2026-01-01 至 2027-12-31</b>；三（三）中固定资产、旧货、住房租赁等为「自 2026-01-01 起」表述，二手车经销优惠衔接至 2027-12-31。到期后是否延续以新文件为准。</p></div>
+  </div>
+  <div class="box"><b>配套铁律：</b>10 号公告第六条明确——除 10 号公告、《增值税法》及其实施条例、2025 年第 17 号公告外，<b>2025 年 12 月 31 日前制发文件规定的国内环节增值税优惠政策同时停止执行</b>。所以旧版「一般纳税人简易计税清单」（财税〔2009〕9 号、财税〔2014〕57 号、财税〔2016〕36 号附件 2 等）已不能作为依据，必须以 10 号公告第三条为准。</div>
+</section>
+
+<section id="s2">
+  <h2>② 可选择 3% 征收率的全部项目（2026-01-01 至 2027-12-31）</h2>
+  <p class="lead">10 号公告三（一），共 14 项加第 15 项衔接的现行有效优惠文件。标「主体限定」的需要特定身份或资质，普通企业不能套用。</p>
+  <table>
+    <thead><tr><th style="width:34px">#</th><th style="width:32%">项目</th><th style="width:12%">征收率</th><th>适用条件 / 主体限定 / 口径要点</th></tr></thead>
+    <tbody>
+      <tr><td class="no">1</td><td>销售自行采掘的建筑用和生产建筑材料所用的砂、土、石料；以自行采掘的砂土石料或其他矿物连续自行生产的砖、瓦、石灰</td><td class="rate">3%</td><td>须「自行采掘 / 连续自行生产」；<b>不含粘土实心砖、瓦</b></td></tr>
+      <tr><td class="no">2</td><td>小型水力发电单位销售自产电力</td><td class="rate">3%</td><td><span class="tag r">主体限定</span>装机容量 5 万千瓦以下（含）</td></tr>
+      <tr><td class="no">3</td><td>销售自来水</td><td class="rate">3%</td><td>2026 年表述不再区分自产/外购/转售；<b>水利工程供应天然水比照执行</b></td></tr>
+      <tr><td class="no">4</td><td>寄售商店代销寄售物品（含居民个人寄售物品）</td><td class="rate">3%</td><td><span class="tag r">主体限定</span>寄售商店</td></tr>
+      <tr><td class="no">5</td><td>典当业销售死当物品</td><td class="rate">3%</td><td><span class="tag r">主体限定</span>典当业</td></tr>
+      <tr><td class="no">6</td><td>提供公共交通运输服务</td><td class="rate">3%</td><td>轮客渡、公交客运、地铁、城市轻轨、出租车、长途客运、班车；班车须固定路线、固定时间、固定站点</td></tr>
+      <tr><td class="no">7</td><td>以清包工方式提供的建筑服务</td><td class="rate">3%</td><td>施工方不采购建筑工程所需材料或只采购辅助材料，收取人工费、管理费或其他费用</td></tr>
+      <tr><td class="no">8</td><td>为建筑工程老项目提供的建筑服务</td><td class="rate">3%</td><td>《建筑工程施工许可证》注明合同开工日期在 <b>2016-04-30 前</b>；未注明或未取得许可证的，看建筑工程承包合同注明的开工日期</td></tr>
+      <tr><td class="no">9</td><td>特定农村金融机构提供金融服务</td><td class="rate">3%</td><td><span class="tag r">主体限定</span>农村信用社、村镇银行、农村资金互助社，以及法人机构在县（市、区、旗）及县以下地区的农村合作银行、农村商业银行；不含直辖市和地级市所辖区</td></tr>
+      <tr><td class="no">10</td><td>非企业单位提供的研发和技术服务、信息技术服务、鉴证咨询服务，以及销售技术、著作权等无形资产</td><td class="rate">3%</td><td><span class="tag r">主体限定</span>非企业单位</td></tr>
+      <tr><td class="no">11</td><td>公路经营企业收取开工日期在 2016-04-30 前的高速公路车辆通行费</td><td class="rate">3%</td><td>开工日期以施工许可证明注明的合同开工日期为准；注意一级/二级公路、桥、闸通行费在 5% 清单</td></tr>
+      <tr><td class="no">12</td><td>提供电影放映服务、仓储服务、装卸搬运服务、收派服务和文化体育服务</td><td class="rate">3%</td><td>按税目分别对应生产生活服务下的广播影视、物流辅助、文化体育等子目</td></tr>
+      <tr><td class="no">13</td><td>提供非学历教育服务、教育辅助服务</td><td class="rate">3%</td><td>2026 年新增含「教育辅助服务」；学历教育服务本身符合规定可免税，不走简易</td></tr>
+      <tr><td class="no">14</td><td>资管产品管理人运营契约制资管产品过程中发生的增值税应税行为</td><td class="rate">3%</td><td><span class="tag r">主体限定</span>管理人范围含银行、信托、公募基金及其子公司、证券/期货公司及其子公司、私募基金管理人、保险资管、养老保险公司等；<b>仅限契约制资管产品</b>（公司型、合伙型不适用）</td></tr>
+      <tr><td class="no">15</td><td>衔接保留的现行有效优惠文件</td><td class="rate">3%</td><td>抗癌药品（财税〔2018〕47 号、2020 年第 39 号、2022 年第 35 号清单）、罕见病药品（财税〔2019〕24 号及两批清单）、中国邮政储蓄银行三农金融事业部涉农贷款（2023 年第 66 号）。<b>普通生物制品的 3% 简易已取消，抗癌药、罕见病药保留</b></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s3">
+  <h2>③ 可选择 5% 征收率的全部项目（2026-01-01 至 2027-12-31）</h2>
+  <p class="lead">10 号公告三（二），共 6 项，全部以 <b>2016-04-30（营改增）</b> 为时间分界，属于老项目过渡安排。注意：法第十一条法定征收率为 3%，这 6 项是 10 号公告明确的过渡例外。</p>
+  <table>
+    <thead><tr><th style="width:34px">#</th><th style="width:44%">项目</th><th style="width:12%">征收率</th><th>要点</th></tr></thead>
+    <tbody>
+      <tr><td class="no">1</td><td>2016-04-30 前签订的不动产融资租赁合同，或以 2016-04-30 前取得的不动产提供的融资租赁服务</td><td class="rate">5%</td><td>看合同签订日或不动产取得日</td></tr>
+      <tr><td class="no">2</td><td>收取开工日期在 2016-04-30 前的一级公路、二级公路、桥、闸通行费</td><td class="rate">5%</td><td>开工日期以施工许可证明注明的合同开工日期为准；高速公路在 3% 清单</td></tr>
+      <tr><td class="no">3</td><td>出租其 2016-04-30 前取得的不动产</td><td class="rate">5%</td><td>一般计税下不动产经营租赁税率为 9%</td></tr>
+      <tr><td class="no">4</td><td>销售其 2016-04-30 前取得（含自建）的不动产</td><td class="rate">5%</td><td>非自建的可按第四条（八）扣除购置原价或取得时作价后计税；一般计税下销售不动产 9%</td></tr>
+      <tr><td class="no">5</td><td>转让其 2016-04-30 前取得的土地使用权</td><td class="rate">5%</td><td>可按第四条（七）扣除取得该土地使用权的原价</td></tr>
+      <tr><td class="no">6</td><td>房地产开发企业销售、出租自行开发的房地产老项目</td><td class="rate">5%</td><td><span class="tag r">主体限定</span>老项目认定：施工许可证（或承包合同）注明合同开工日期在 2016-04-30 前；含围填海项目、购入未完工老项目继续开发后以自己名义立项销售</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s4">
+  <h2>④ 按「规定征收率」减按计税的项目（与一般纳税人相关）</h2>
+  <p class="lead">10 号公告三（三）共 7 项，其中 2、4、6 项专属于小规模纳税人或自然人；与一般纳税人相关的是下列 4 项。</p>
+  <table>
+    <thead><tr><th style="width:38%">项目</th><th style="width:16%">计税方式</th><th>条件与口径</th></tr></thead>
+    <tbody>
+      <tr><td>销售自己使用过的固定资产</td><td class="rate">3% 减按 2%</td><td><b>必须同时满足</b>：属于《增值税法》第二十二条规定不得抵扣且未抵扣进项税额的固定资产（用于简易计税、免税、集体福利/个人消费、非正常损失等）；固定资产指使用期限超过 12 个月的机器、机械、运输工具及其他与生产经营相关的设备、工具、器具。<b>购进时已抵扣过进项的，销售时按适用税率一般计税，不能简易</b></td></tr>
+      <tr><td>销售旧货</td><td class="rate">3% 减按 2%</td><td>旧货＝进入二次流通、具有部分使用价值的货物（含旧汽车、旧摩托车、旧游艇），<b>不包括自己使用过的物品</b>。一般纳税人销售自己使用过的「非固定资产」物品（低值易耗品、办公用品等）按适用税率一般计税</td></tr>
+      <tr><td>住房租赁企业向个人出租住房（衔接 2021 年第 24 号公告）</td><td class="rate">5% 减按 1.5%</td><td><span class="tag r">主体限定</span>住房租赁企业中的一般纳税人，按全部出租收入选择；也可选择一般计税。一般计税下不动产租赁 9%</td></tr>
+      <tr><td>从事二手车经销的纳税人销售其收购的二手车（衔接 2023 年第 63 号公告）</td><td class="rate">3% 减按 0.5%</td><td>执行期至 2027-12-31；须是「收购再销售」的二手车经销业务，不同于企业卖自用车</td></tr>
+    </tbody>
+  </table>
+  <div class="box"><b>不属于一般纳税人可选项（别记混）：</b>小规模纳税人（不含自然人）销售自己使用过的固定资产 3% 减按 2%；个人（不含个体工商户中的一般纳税人）出租住房 3% 减按 1.5%；小规模纳税人除销售/出租不动产、转让土地使用权外的应税交易 3% 减按 1%（2026-2027）。这三项主体不是一般纳税人。</div>
+</section>
+
+<section id="s5">
+  <h2>⑤ 2026 年起不再适用简易计税 / 口径变了的事项（重点风险）</h2>
+  <p class="lead">10 号公告第三条未列入 + 第六条旧优惠停止执行 + 第五条（六）明文停止，以下项目不能再按旧文件选 3% 或 5% 简易。</p>
+  <table>
+    <thead><tr><th style="width:34%">旧做法</th><th style="width:20%">2026 起</th><th>依据 / 说明</th></tr></thead>
+    <tbody>
+      <tr><td>一般纳税人为<b>甲供工程</b>提供的建筑服务选 3% 简易；总承包单位为房屋建筑地基与基础、主体结构提供工程服务且建设单位自采钢材/混凝土/砌体/预制构件适用简易</td><td class="rate">停止执行，按 9% 一般计税</td><td>10 号公告五（六）明文：财税〔2016〕36 号附件 2 与财税〔2017〕58 号相关规定自 2026-01-01 停止执行。<b>2026-01-01 前已适用简易计税的项目，继续按原政策执行</b>（以已发生纳税义务并实际适用为准，建议与主管税局确认）</td></tr>
+      <tr><td>一般纳税人提供<b>劳务派遣服务</b>选 5% 差额简易；安全保护服务比照</td><td class="rate">6% 一般计税 + 差额扣除</td><td>重庆、江苏、内蒙古税务明确：10 号公告简易计税项目不含劳务派遣。2026-2027 可扣除代用工单位支付的工资、福利、社保及住房公积金；须持《劳务派遣经营许可证》，保安公司须持《保安服务许可证》，并留存工资/社保/公积金凭证</td></tr>
+      <tr><td>一般纳税人提供<b>人力资源外包服务</b>按 5% 简易</td><td class="rate">未列入清单</td><td>10 号公告三（二）5% 项目无此项，按经纪代理服务 6% 一般计税（第三方新旧对比亦列为取消，具体以主管税务机关口径为准）</td></tr>
+      <tr><td>销售自产<b>商品混凝土</b>（以水泥为原料）3% 简易</td><td class="rate">13% 一般计税</td><td>忻州、安徽税务及人民日报解读明确：不在 10 号公告简易范围；取消原因是打通抵扣链条</td></tr>
+      <tr><td>销售自产/经营的<b>普通生物制品</b>：自产微生物类生物制品、药品经营企业销售生物制品、兽用药品经营企业销售兽用生物制品、单采血浆站非临床用人体血液</td><td class="rate">按适用税率一般计税</td><td>10 号公告未延续财税〔2009〕9 号、总局 2012 年第 20 号、2016 年第 8 号等；安徽税务、人民日报解读明确「普通生物制品改 13%」。<b>抗癌药品、罕见病药品 3% 简易仍保留</b></td></tr>
+      <tr><td>动漫企业为开发动漫产品提供的相关服务及境内转让动漫版权 3% 简易</td><td class="rate">未列入清单</td><td>10 号公告三（一）无此项，按对应服务税目一般计税</td></tr>
+      <tr><td>以营改增试点前取得的有形动产为标的的经营租赁、试点前签订尚未执行完毕的有形动产租赁合同 3% 简易</td><td class="rate">未列入清单</td><td>按有形动产租赁 13% 一般计税</td></tr>
+      <tr><td>光伏发电项目发电户销售电力、销售设备同时提供安装按甲供工程简易等旧口径</td><td class="rate">未列入清单</td><td>旧文件停止执行；销售自产货物＋安装按 2026 年第 13 号公告「一项交易按主要业务」处理，不再拆开简易</td></tr>
+      <tr><td>旧版「销售自己使用过的固定资产」按购进时间/试点身份分流的多种过渡规定</td><td class="rate">统一为一个条件</td><td>2026 年起只看「是否属于法第二十二条不得抵扣且未抵扣进项税额」，不再区分 2008 年底前购进、试点前后、认定一般纳税人前购进等老口径</td></tr>
+      <tr><td>一般纳税人销售/出租不动产、转让土地使用权按 5% 差额或全额简易的旧细分规则</td><td class="rate">保留但表述合并</td><td>新规合并为「2016-04-30 前取得（含自建）」等 6 项；差额扣除改由 10 号公告第四条（七）（八）规定</td></tr>
+    </tbody>
+  </table>
+  <p class="small" style="margin-top:12px">说明：上表「未列入清单」类项目，依据 10 号公告第六条（2025 年底前国内环节增值税优惠政策停止执行）及第三条正面清单判断；第三方新旧对比资料亦作同样标注。涉及金额较大的历史项目，务必携合同与主管税务机关确认过渡口径。</p>
+</section>
+
+<section id="s6">
+  <h2>⑥ 与简易计税配套的差额扣除（10 号公告第四条，2026-2027）</h2>
+  <p class="lead">差额扣除不等于简易计税，但常被一起用，尤其建筑、不动产、劳务派遣。以下为与一般纳税人相关的主要项目。</p>
+  <table>
+    <thead><tr><th style="width:40%">业务</th><th>可扣除价款</th></tr></thead>
+    <tbody>
+      <tr><td>提供建筑服务且适用简易计税</td><td>支付的分包款（四（四））</td></tr>
+      <tr><td>一般纳税人提供劳务派遣服务（6% 一般计税）</td><td>代用工单位支付给劳务派遣员工的工资、福利、社保及住房公积金（四（五））；保安服务比照</td></tr>
+      <tr><td>提供旅游服务</td><td>代付的住宿费、餐饮费、交通费、签证费、门票费及支付给其他接团旅游企业的旅游费用（四（六））</td></tr>
+      <tr><td>转让 2016-04-30 前取得的土地使用权，选择简易计税</td><td>取得该土地使用权的原价（四（七））</td></tr>
+      <tr><td>一般纳税人销售 2016-04-30 前取得（不含自建）的不动产，选择简易计税</td><td>不动产购置原价或取得时的作价（四（八））</td></tr>
+      <tr><td>房地产开发企业销售一般计税的房地产项目</td><td>受让土地时向政府支付的土地价款等，按销售面积比例分摊（四（九））</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section id="s7">
+  <h2>⑦ 实操要点与政策依据</h2>
+  <h3>决策顺序（建议）</h3>
+  <ul>
+    <li>① 先看业务是否落在 10 号公告第三条正面清单内 → 不在清单，一律一般计税；</li>
+    <li>② 再核主体资格与时间条件（是否 2016-04-30 前取得/开工、是否有许可证、是否非企业单位/资管管理人等）；</li>
+    <li>③ 测算：简易后本环节不得抵扣进项，且只能按征收率开专票，下游抵扣减少，报价与投标成本要同步调整；</li>
+    <li>④ 一旦选择，36 个月锁定；除房地产项目、建筑服务外须就同一项目全部应税交易一并选择；</li>
+    <li>⑤ 分别核算不同税率/征收率销售额，留存合同、许可证、老项目证明、购置原价、工资社保凭证等备查资料。</li>
+  </ul>
+  <h3>主要依据</h3>
+  <ul>
+    <li>《中华人民共和国增值税法》（主席令第 41 号）第八条、第十一条、第十二条、第二十二条 — <a href="https://shanghai.chinatax.gov.cn/zcfw/zcfgk/zzs/202412/t474694.html" target="_blank">全文</a></li>
+    <li>《财政部 税务总局关于增值税法施行后增值税优惠政策衔接事项的公告》（2026 年第 10 号）第三、四、五、六条 — <a href="https://fgk.chinatax.gov.cn/zcfgk/c102416/c5247434/content.html" target="_blank">税务总局政策法规库全文</a> · <a href="https://12366.chinatax.gov.cn/sscx/detail?code=0000000002026020600007&flag=2&tslx=" target="_blank">12366 问答</a></li>
+    <li>《财政部 税务总局关于增值税进项税额抵扣等有关事项的公告》（2026 年第 13 号）：一项交易按主要业务适用税率（销售货物＋安装等不再拆开简易）</li>
+    <li>甲供工程停止执行：10 号公告五（六）；劳务派遣改 6% 差额：<a href="https://chongqing.chinatax.gov.cn/cqtax/zcwj/rdwd/grsds/202603/t20260303_379781.html" target="_blank">重庆税务</a>、<a href="https://jiangsu.chinatax.gov.cn/art/2026/3/16/art_8353_1717901.html" target="_blank">江苏税务</a></li>
+    <li>商品混凝土/生物制品取消：<a href="https://shanxi.chinatax.gov.cn/hdjl/zxftmx/xz-11422-531-29638" target="_blank">忻州税务访谈</a>、<a href="https://anhui.chinatax.gov.cn/art/2026/4/8/art_13774_89.html" target="_blank">安徽税务</a></li>
+    <li>销售额换算与减按 2% 口径：<a href="https://shenzhen.chinatax.gov.cn/nsrxt/pc/newsDetails.html?id=3515" target="_blank">深圳税务 12366 热点</a></li>
+  </ul>
+  <div class="box"><b>使用提醒：</b>本表按 2026 年第 10 号公告正面清单整理，过渡期至 2027-12-31；旧文件（财税〔2009〕9 号、财税〔2016〕36 号附件 2 等）已停止执行，不要再按旧清单申报。边界业务、老项目过渡、取消项目的历史合同，请以主管税务机关或 12366 确认为准。</div>
+</section>
+
+<footer>一般纳税人简易计税事项速查 · 整理于 2026-12-09 · 仅供实务参考</footer>
+</div>
+<script>
+var rows=[].slice.call(document.querySelectorAll('table tbody tr'));
+rows.forEach(function(tr){tr.dataset.s=tr.textContent.replace(/\s+/g,' ').toLowerCase()});
+var q=document.getElementById('q'),cnt=document.getElementById('cnt');
+function run(){var k=q.value.trim().toLowerCase(),n=0;rows.forEach(function(tr){var hit=!k||tr.dataset.s.indexOf(k)>-1;tr.style.display=hit?'':'none';if(hit)n++});cnt.textContent=k?'匹配 '+n+' 行':''}
+q.addEventListener('input',run);
+document.getElementById('reset').addEventListener('click',function(){q.value='';run();q.focus()});
+</script>
+</body>
+</html>
